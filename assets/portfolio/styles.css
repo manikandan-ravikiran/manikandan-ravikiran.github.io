@@ -29,3 +29,6 @@
 .hero{grid-template-columns:270px minmax(0,1fr);gap:40px}
 @media(max-width:850px){.hero{grid-template-columns:240px minmax(0,1fr);gap:28px}}
 @media(max-width:600px){.hero{grid-template-columns:1fr;gap:25px}.hero .profile-photo{max-width:270px;width:min(270px,100%)}}
+
+/* Approved close-up: display the exact supplied crop without additional trimming. */
+.conference-photo-crop{aspect-ratio:592 / 850}.hero .profile-photo .conference-photo-crop img{position:static;display:block;width:100%;max-width:100%;height:auto;border-radius:4px}
