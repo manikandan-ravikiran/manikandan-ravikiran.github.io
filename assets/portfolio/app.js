@@ -1,7 +1,7 @@
 const filters = document.querySelectorAll('[data-filter]');
 const papers = [...document.querySelectorAll('.publication')];
 const search = document.querySelector('#search');
-let topic = 'all';
+let topic = '0';
 function updatePublications() {
   const query = search.value.trim().toLowerCase();
   document.querySelector('.publication-list').classList.toggle('topic-filtered', topic !== 'all');
