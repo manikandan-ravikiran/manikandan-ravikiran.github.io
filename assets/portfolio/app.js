@@ -29,3 +29,13 @@ for (const button of filters) button.addEventListener('click', () => {
 });
 search.addEventListener('input', updatePublications);
 updatePublications();
+
+const collaboratorStrip = document.querySelector('.collaborator-marquee');
+const collaboratorMotionButton = document.querySelector('.collaborator-motion-toggle');
+if (collaboratorStrip && collaboratorMotionButton) {
+  collaboratorMotionButton.addEventListener('click', () => {
+    const paused = collaboratorStrip.classList.toggle('is-paused');
+    collaboratorMotionButton.setAttribute('aria-pressed', String(paused));
+    collaboratorMotionButton.textContent = paused ? 'Resume movement' : 'Pause movement';
+  });
+}
