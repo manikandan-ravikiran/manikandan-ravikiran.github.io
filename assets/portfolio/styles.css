@@ -59,3 +59,7 @@
 .about-copy,.background,.collaborators-details{min-width:0}.collaborator-marquee{max-width:100%}
 
 .experience-section .background{margin-top:24px}.experience-list{list-style:none;padding:0;margin:0 0 27px}.experience-list>li{padding:20px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.85;color:var(--muted)}.experience-list>li:first-child{padding-top:0}.experience-list p{margin:0}.experience-list strong{color:var(--ink);font-weight:600}.experience-section .about-copy{width:100%}
+
+
+/* Compact page-view badge, with a readable service-failure fallback. */
+.traffic-link{display:inline-flex;align-items:center;min-height:24px}.traffic-link img{height:20px;width:auto;max-width:100%;vertical-align:middle}.traffic-link img[hidden]{display:none}.traffic-link.is-loaded .traffic-fallback{display:none}

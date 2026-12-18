@@ -39,3 +39,16 @@ if (collaboratorStrip && collaboratorMotionButton) {
     collaboratorMotionButton.textContent = paused ? 'Resume movement' : 'Pause movement';
   });
 }
+
+
+// Only count loads on the published site, never local previews or file exports.
+const pageViewCounter = document.getElementById('page-view-counter');
+if (pageViewCounter && window.location.hostname === 'manikandan-ravikiran.github.io') {
+  pageViewCounter.addEventListener('load', () => {
+    pageViewCounter.hidden = false;
+    pageViewCounter.closest('.traffic-link').classList.add('is-loaded');
+  }, { once: true });
+  pageViewCounter.addEventListener('error', () => { pageViewCounter.hidden = true; }, { once: true });
+  pageViewCounter.referrerPolicy = 'no-referrer';
+  pageViewCounter.src = 'https://hits.sh/manikandan-ravikiran.github.io.svg?label=Page%20views&color=315f95&labelColor=526171';
+}
