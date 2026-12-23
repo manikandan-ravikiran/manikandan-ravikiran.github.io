@@ -67,3 +67,7 @@
 
 /* Oval presentation of the supplied outdoor portrait. */
 .conference-photo-crop{aspect-ratio:4 / 5;border-radius:50%;overflow:hidden}.hero .profile-photo .conference-photo-crop img{display:block;width:100%;max-width:100%;height:100%;object-fit:cover;object-position:50% 50%;border-radius:0}
+
+
+/* Recognition is visible before each featured paper title. */
+.featured-paper>.paper-award{align-self:flex-start;margin:0 0 16px;padding:5px 10px;border:1px solid #e4cc88;border-radius:4px;background:#fff8e5;color:#705214;font-size:12px;line-height:1.5;font-weight:650}.award-paper{border-top:3px solid #c3a04b}.publication>.publication-award{display:inline-block;margin:8px 0 0;padding:3px 8px;border-radius:3px;background:#fff8e5;color:#705214;font-size:12px;font-weight:600}
