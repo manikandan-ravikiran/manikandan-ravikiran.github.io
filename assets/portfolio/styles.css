@@ -63,3 +63,7 @@
 
 /* Compact page-view badge, with a readable service-failure fallback. */
 .traffic-link{display:inline-flex;align-items:center;min-height:24px}.traffic-link img{height:20px;width:auto;max-width:100%;vertical-align:middle}.traffic-link img[hidden]{display:none}.traffic-link.is-loaded .traffic-fallback{display:none}
+
+
+/* Oval presentation of the supplied outdoor portrait. */
+.conference-photo-crop{aspect-ratio:4 / 5;border-radius:50%;overflow:hidden}.hero .profile-photo .conference-photo-crop img{display:block;width:100%;max-width:100%;height:100%;object-fit:cover;object-position:50% 50%;border-radius:0}
